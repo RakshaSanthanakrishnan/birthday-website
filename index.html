@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Happy Birthday</title>
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ 
+<!-- Page 1: Advanced Birthday Wish -->
+<div class="page page1" id="page1">
+    <div class="content">
+        <h1>Advanced Happy Birthday en thangameyy !</h1>
+        <p>Your day is just around the corner and this is just a small gesture to make you feel special !</p>
+        <button onclick="showPage2()">Adutha page ponga bye ! ➜</button>
+    </div>
+</div>
+ 
+<!-- Page 2: Photo Cards -->
+<div class="page page2" id="page2">
+    <div class="content">
+        <h2>Vandhu ovvoru card um thodunga ! 💌</h2>
+        <div class="cards">
+            <div class="card">
+                <div class="front">
+                    <img src="images/photo1.jpg" alt="Card 1">
+                </div>
+                <div class="back">Be happy and alwyas keep smiling !</div>
+            </div>
+            <div class="card">
+                <div class="front">
+                    <img src="images/photo2.jpg" alt="Card 2">
+                </div>
+                <div class="back"> Thank you and Sorry for everything :)</div>
+            </div>
+            <div class="card">
+                <div class="front">
+                    <img src="images/photo3.jpg" alt="Card 3">
+                </div>
+                <div class="back">Happy Boyfriend's day da fraud uhh </div>
+            </div>
+        </div>
+        <button onclick="showPage1()">Back ⬅</button>
+    </div>
+</div>
+ 
+<script>
+function showPage2() {
+    document.getElementById('page1').style.display = 'none';
+    document.getElementById('page2').style.display = 'flex';
+}
+ 
+function showPage1() {
+    document.getElementById('page2').style.display = 'none';
+    document.getElementById('page1').style.display = 'flex';
+}
+</script>
+ 
+</body>
+</html>
